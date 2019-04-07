@@ -47,3 +47,8 @@ Specialized implementations-
 **Retrieve Bean from Spring Container**
 
 `Coach theCoach = context.getBean("myCoach", Coach.class);`
+
+## Injection Type
+
+* Constructor Injection
+* Setter Injection
